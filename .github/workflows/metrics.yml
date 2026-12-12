@@ -26,7 +26,4 @@ jobs:
           plugin_languages: yes
           plugin_languages_colors: github
           plugin_languages_threshold: 0%
-          plugin_lines: yes
-          plugin_lines_sections: history, repositories
           plugin_stargazers: yes
-          plugin_starred: yes
