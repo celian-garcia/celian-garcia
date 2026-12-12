@@ -31,16 +31,6 @@
 | [open-telemetry/opentelemetry-collector-contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib) ⭐ 5k | Contrib repo of the OpenTelemetry Collector |
 | [prometheus-community/monaco-promql](https://github.com/prometheus-community/monaco-promql) | PromQL support for the Monaco editor |
 
-**My own repos**
-
-| Repo | What it is | Stack |
-|---|---|---|
-| [rando3D](https://github.com/celian-garcia/rando3D) ⭐ 11 | 3D web visualisation of hiking trails with Babylon.js | JavaScript |
-| [gccx-cmake](https://github.com/celian-garcia/gccx-cmake) ⭐ 4 | Docker images with GCC + CMake in any version | Dockerfile / Shell |
-| [firefly-api](https://github.com/celian-garcia/firefly-api) ⭐ 2 | C++ web app exposing the Fly 3D-reconstruction library | C++ |
-| [fly](https://github.com/celian-garcia/fly) | C++ library of 3D reconstruction | C++ |
-| [Bomba](https://github.com/celian-garcia/Bomba) | Procedural spray-can texture generation from photos + WebGL visualisation | HTML / WebGL |
-
 ### 🛠️ Languages &amp; tools
 
 <p>
