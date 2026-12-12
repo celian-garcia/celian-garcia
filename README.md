@@ -46,11 +46,9 @@
 
 ### 📊 GitHub stats
 
-[![Celian Garcia's github stats](https://github-readme-stats.vercel.app/api?username=celian-garcia&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues,contribs)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=celian-garcia&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=celian-garcia&theme=tokyonight)](https://git.io/streak-stats)
-
 ![metrics](./github-metrics.svg)
+
+_Stats generated automatically every night by the `Metrics` workflow (lowlighter/metrics) — activity, languages, contributions calendar, streaks, stargazers…_
 
 ### 📫 How to reach me
 
